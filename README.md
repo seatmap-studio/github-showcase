@@ -33,18 +33,11 @@ The repository ships TypeScript integration examples and synthetic venue data. T
 
 ## Commercial licensing
 
-Prices are for one named product under a one-time, non-exclusive commercial license. Choose the billing region when requesting a quote.
+**Pricing on request.** A one-time, non-exclusive commercial license for one product is available as private packages or with source code. The source license allows internal adaptation for the agreed product. Standalone SDK resale and redistribution require separate permission.
 
-| Market | Private packages | Source delivery |
-|---|---:|---:|
-| Russia / CIS | from ₽349,000 | from ₽649,000 |
-| EU / UK | from €4,900 | from €8,900 |
-| UAE / Gulf | from AED 19,500 | from AED 34,500 |
-| USD quotes | from USD 5,400 | from USD 9,900 |
+**IP buyout terms on request.** Assignment of seller-owned IP is available under a separate agreement. Third-party software retains its own license terms.
 
-The source license allows internal adaptation for the agreed product. Standalone SDK resale and redistribution require separate permission. Prices exclude applicable tax and bespoke integration.
-
-**IP buyout available.** Indicative asking price: **USD 74,900** for assignment of seller-owned IP under a separate asset agreement. Third-party software retains its own license terms.
+[Licensing & contact](https://seatmap-studio.pages.dev/#/license)
 
 Written enquiries: **[Telegram @leofit_support](https://t.me/leofit_support) / [tsarskiypodgonbratik@gmail.com](mailto:tsarskiypodgonbratik@gmail.com)**
 
